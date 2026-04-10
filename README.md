@@ -7,6 +7,12 @@ Bu proje, Olist veri seti üzerinde müşteri sadakati, lojistik performans ve s
 - **Lojistik Etki:** Teslimat gecikmelerinin müşteri puanları (`review_score`) üzerindeki yıkıcı etkisinin ispatlanması.
 - **Zaman Serisi:** 2017-2018 büyüme trendleri ve Black Friday mevsimsellik analizi.
 
+## 📂 Data Source
+Bu analizde kullanılan veri seti, Kaggle üzerinden erişilebilen **Brazilian E-Commerce Public Dataset by Olist** koleksiyonudur. 
+Veri seti; 2016 - 2018 yılları arasında Brezilya'daki yaklaşık 100.000 siparişe ait gerçek ve anonimleştirilmiş bilgileri içermektedir.
+
+🔗 [Kaggle Veri Seti Linki](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
 ## 🛠️ Kullanılan Teknolojiler
 - Python (Pandas, NumPy)
 - Matplotlib & Seaborn (Veri Görselleştirme)
